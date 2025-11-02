@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="landing-page">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <i class="fas fa-user-shield landing-icon"></i>
+            <h1 class="display-3 fw-bold text-gradient mb-3">Face Recognition</h1>
+            <h2 class="display-5 text-gradient">Attendance System</h2>
+            <p class="lead text-muted mt-4">Secure, Fast, and Intelligent Attendance Management</p>
+        </div>
+
+        <div class="row g-4 mt-5">
+            <!-- Admin Portal -->
+            <div class="col-md-4">
+                <div class="portal-card card border-0 shadow-lg h-100 hover-lift">
+                    <div class="card-body text-center p-5">
+                        <div class="portal-icon admin-portal mb-4">
+                            <i class="fas fa-user-cog fa-4x"></i>
+                        </div>
+                        <h3 class="card-title fw-bold mb-3">Admin Portal</h3>
+                        <p class="card-text text-muted mb-4">
+                            Manage students, view reports, and control system settings
+                        </p>
+                        <div class="features-list text-start mb-4">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Student Enrollment</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Attendance Reports</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Semester Migration</span>
+                            </div>
+                        </div>
+                        <a href="/admin/login" class="btn btn-admin btn-lg w-100">
+                            <i class="fas fa-sign-in-alt me-2"></i>Access Admin
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Attendance Portal -->
+            <div class="col-md-4">
+                <div class="portal-card card border-0 shadow-lg h-100 hover-lift">
+                    <div class="card-body text-center p-5">
+                        <div class="portal-icon attendance-portal mb-4">
+                            <i class="fas fa-camera fa-4x"></i>
+                        </div>
+                        <h3 class="card-title fw-bold mb-3">Mark Attendance</h3>
+                        <p class="card-text text-muted mb-4">
+                            Quick face recognition attendance marking system
+                        </p>
+                        <div class="features-list text-start mb-4">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Real-time Recognition</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Instant Verification</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Secure & Fast</span>
+                            </div>
+                        </div>
+                        <a href="/attendance" class="btn btn-attendance btn-lg w-100">
+                            <i class="fas fa-user-check me-2"></i>Mark Attendance
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Portal -->
+            <div class="col-md-4">
+                <div class="portal-card card border-0 shadow-lg h-100 hover-lift">
+                    <div class="card-body text-center p-5">
+                        <div class="portal-icon student-portal mb-4">
+                            <i class="fas fa-user-graduate fa-4x"></i>
+                        </div>
+                        <h3 class="card-title fw-bold mb-3">Student Portal</h3>
+                        <p class="card-text text-muted mb-4">
+                            View your attendance records and personal information
+                        </p>
+                        <div class="features-list text-start mb-4">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>View Attendance</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Track Progress</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Personal Dashboard</span>
+                            </div>
+                        </div>
+                        <a href="/student/login" class="btn btn-student btn-lg w-100">
+                            <i class="fas fa-sign-in-alt me-2"></i>Student Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card border-0 shadow-lg bg-gradient-info text-white">
+                    <div class="card-body p-5 text-center">
+                        <h4 class="mb-3"><i class="fas fa-shield-alt me-2"></i>Secure & Reliable</h4>
+                        <p class="mb-0">Powered bY</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
